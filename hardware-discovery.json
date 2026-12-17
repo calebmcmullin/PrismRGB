@@ -1,0 +1,256 @@
+{
+  "vid": "258a",
+  "pid": "0049",
+  "collections": [
+    {
+      "path": "\\\\?\\HID#VID_258A&PID_0049&MI_00#b&66dfb18&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}\\KBD",
+      "manufacturer": "BY Tech",
+      "product": "Gaming Keyboard",
+      "usage_page": "0001",
+      "usage": "0006",
+      "reports": {
+        "input": {
+          "max_windows_bytes": 9,
+          "ids": [
+            0
+          ]
+        },
+        "output": {
+          "max_windows_bytes": 2,
+          "ids": [
+            0
+          ]
+        },
+        "feature": {
+          "max_windows_bytes": 0,
+          "ids": []
+        }
+      }
+    },
+    {
+      "path": "\\\\?\\HID#VID_258A&PID_0049&MI_01&Col01#b&1d6942aa&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "manufacturer": "BY Tech",
+      "product": "Gaming Keyboard",
+      "usage_page": "0001",
+      "usage": "0080",
+      "reports": {
+        "input": {
+          "max_windows_bytes": 2,
+          "ids": [
+            1
+          ]
+        },
+        "output": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "feature": {
+          "max_windows_bytes": 0,
+          "ids": []
+        }
+      }
+    },
+    {
+      "path": "\\\\?\\HID#VID_258A&PID_0049&MI_01&Col02#b&1d6942aa&0&0001#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "manufacturer": "BY Tech",
+      "product": "Gaming Keyboard",
+      "usage_page": "000c",
+      "usage": "0001",
+      "reports": {
+        "input": {
+          "max_windows_bytes": 3,
+          "ids": [
+            2
+          ]
+        },
+        "output": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "feature": {
+          "max_windows_bytes": 0,
+          "ids": []
+        }
+      }
+    },
+    {
+      "path": "\\\\?\\HID#VID_258A&PID_0049&MI_01&Col03#b&1d6942aa&0&0002#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "manufacturer": "BY Tech",
+      "product": "Gaming Keyboard",
+      "usage_page": "ff00",
+      "usage": "0001",
+      "reports": {
+        "input": {
+          "max_windows_bytes": 4,
+          "ids": [
+            3
+          ]
+        },
+        "output": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "feature": {
+          "max_windows_bytes": 0,
+          "ids": []
+        }
+      }
+    },
+    {
+      "path": "\\\\?\\HID#VID_258A&PID_0049&MI_01&Col04#b&1d6942aa&0&0003#{4d1e55b2-f16f-11cf-88cb-001111000030}\\KBD",
+      "manufacturer": "BY Tech",
+      "product": "Gaming Keyboard",
+      "usage_page": "0001",
+      "usage": "0006",
+      "reports": {
+        "input": {
+          "max_windows_bytes": 16,
+          "ids": [
+            4
+          ]
+        },
+        "output": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "feature": {
+          "max_windows_bytes": 0,
+          "ids": []
+        }
+      }
+    },
+    {
+      "path": "\\\\?\\HID#VID_258A&PID_0049&MI_01&Col05#b&1d6942aa&0&0004#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "manufacturer": "BY Tech",
+      "product": "Gaming Keyboard",
+      "usage_page": "ff00",
+      "usage": "0001",
+      "reports": {
+        "input": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "output": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "feature": {
+          "max_windows_bytes": 6,
+          "ids": [
+            5
+          ]
+        }
+      }
+    },
+    {
+      "path": "\\\\?\\HID#VID_258A&PID_0049&MI_01&Col06#b&1d6942aa&0&0005#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "manufacturer": "BY Tech",
+      "product": "Gaming Keyboard",
+      "usage_page": "ff00",
+      "usage": "0001",
+      "reports": {
+        "input": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "output": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "feature": {
+          "max_windows_bytes": 1032,
+          "ids": [
+            6
+          ]
+        }
+      }
+    },
+    {
+      "path": "\\\\?\\HID#VID_258A&PID_0049&MI_01&Col07#b&1d6942aa&0&0006#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "manufacturer": "BY Tech",
+      "product": "Gaming Keyboard",
+      "usage_page": "0001",
+      "usage": "0002",
+      "reports": {
+        "input": {
+          "max_windows_bytes": 8,
+          "ids": [
+            7
+          ]
+        },
+        "output": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "feature": {
+          "max_windows_bytes": 0,
+          "ids": []
+        }
+      }
+    },
+    {
+      "path": "\\\\?\\HID#VID_258A&PID_0049&MI_01&Col08#b&1d6942aa&0&0007#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "manufacturer": "BY Tech",
+      "product": "Gaming Keyboard",
+      "usage_page": "ff00",
+      "usage": "0001",
+      "reports": {
+        "input": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "output": {
+          "max_windows_bytes": 0,
+          "ids": []
+        },
+        "feature": {
+          "max_windows_bytes": 382,
+          "ids": [
+            8
+          ]
+        }
+      }
+    }
+  ],
+  "usb": {
+    "device_address": 15,
+    "device_descriptor_hex": "12010002000000088a254900050101020001",
+    "configuration_descriptor_hex": "09023b00020100a0fa0904000001030101000921110100012243000705810308000109040100010300000009211101000122fb0007058203100001",
+    "interfaces": [
+      {
+        "number": 0,
+        "alternate": 0,
+        "class": 3,
+        "subclass": 1,
+        "protocol": 1,
+        "endpoints": [
+          {
+            "address": "0x81",
+            "attributes": 3,
+            "max_packet_bytes": 8,
+            "interval": 1
+          }
+        ],
+        "report_descriptor_bytes": 67,
+        "report_descriptor_hex": "05010906a101050719e029e71500250195087501810295017508810395067508150026ff00050719002aff0081002501950575010508190129059102950175039103c0"
+      },
+      {
+        "number": 1,
+        "alternate": 0,
+        "class": 3,
+        "subclass": 0,
+        "protocol": 0,
+        "endpoints": [
+          {
+            "address": "0x82",
+            "attributes": 3,
+            "max_packet_bytes": 16,
+            "interval": 1
+          }
+        ],
+        "report_descriptor_bytes": 251,
+        "report_descriptor_hex": "0601000980a10185011981298315002501950375018102950175058101c0050c0901a101850219002aff02150026ff7f950175108100c00600ff0901a1018503150026ff00092f750895038102c005010906a101850405071904297015002501750195788102c00600ff0901a1018505150026ff001901290275089505b102c00600ff0901a1018506150026ff00190129027508960704b102c005010902a10185070901a1000509150025011901290575019505810295038101050116008026ff7f093009317510950281061581257f0938750895018106050c0a380295018106c0c00600ff0901a1018508150026ff0009007508967d01b102c0"
+      }
+    ]
+  }
+}

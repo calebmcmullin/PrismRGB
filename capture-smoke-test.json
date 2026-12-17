@@ -1,0 +1,89 @@
+{
+  "evidence_id": "ev_2e011d714dc40e0eb6408ae283bd194751d63f10b4f2fe0b50cbbeac4e4bfe06",
+  "evidence_format": 2,
+  "subject": {
+    "identity": {
+      "kind": "unknown",
+      "reason": "not-observed"
+    },
+    "name": null,
+    "local_path": null
+  },
+  "provider": {
+    "id": "frida",
+    "name": "Frida",
+    "version": null
+  },
+  "analysis_profile": null,
+  "predicate_type": "rea.frida.instrumentation-observation",
+  "operation": "instrument_with_frida",
+  "parameters": {
+    "session_id": "1d3ec0bc-9a8c-4f73-98af-5905a26f2b44",
+    "device_id": "local",
+    "mode": "spawn",
+    "program": "C:\\Users\\CookieCaleb\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "argv": [
+      "-B",
+      "-c",
+      "import ctypes as C,time; from ctypes import wintypes as W; k=C.WinDLL('kernel32'); op=k.CreateFileW; op.argtypes=(W.LPCWSTR,W.DWORD,W.DWORD,C.c_void_p,W.DWORD,W.DWORD,W.HANDLE); op.restype=W.HANDLE; h=op(r'\\\\?\\HID#VID_258A&PID_0049&MI_01&Col05#b&1d6942aa&0&0004#{4d1e55b2-f16f-11cf-88cb-001111000030}',0,3,None,3,0,None); time.sleep(3); k.CloseHandle(h)"
+    ]
+  },
+  "raw_result": null,
+  "normalized_result": {
+    "capture_limits": {
+      "session_bytes": 16777216,
+      "message_type_bytes": 4096,
+      "message_text_bytes": 32768,
+      "json_nodes": 250000,
+      "json_depth": 64
+    },
+    "session_id": "1d3ec0bc-9a8c-4f73-98af-5905a26f2b44",
+    "device_id": "local",
+    "state": "detached",
+    "detachment": {
+      "reason": "process-terminated"
+    },
+    "target": "C:\\Users\\CookieCaleb\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "pid": 5764,
+    "mode": "spawn",
+    "scripts": [
+      {
+        "script_id": "ddccd088-6f34-4f5c-8b55-a44c013a68b5",
+        "name": "rea-ddccd088-6f34-4f5c-8b55-a44c013a68b5"
+      }
+    ],
+    "messages": [
+      {
+        "script_id": "ddccd088-6f34-4f5c-8b55-a44c013a68b5",
+        "type": "send",
+        "payload": {
+          "event": "ready",
+          "utc": "2026-12-17T03:55:14.149Z"
+        }
+      },
+      {
+        "script_id": "ddccd088-6f34-4f5c-8b55-a44c013a68b5",
+        "type": "send",
+        "payload": {
+          "event": "open",
+          "path": "\\\\?\\HID#VID_258A&PID_0049&MI_01&Col05#b&1d6942aa&0&0004#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+          "utc": "2026-12-17T03:55:14.167Z"
+        }
+      }
+    ],
+    "messages_truncated": false,
+    "source_kind": "file",
+    "source_path": "C:\\Users\\CookieCaleb\\Desktop\\ps3-xinput\\capture_hid.js",
+    "source_sha256": "636f3ca169fc0203f1f7e345b9681454019fde8ea29d4250f3aa7ac874119606",
+    "cleanup_error": null
+  },
+  "confidence": "observed",
+  "authority": "external-service",
+  "environment": null,
+  "limitations": [
+    "The target operating system and architecture were not reported by this observation."
+  ],
+  "relationship_coverage": null,
+  "locations": [],
+  "evidence_links": []
+}
