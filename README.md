@@ -1,34 +1,57 @@
-# Prism RGB
+# 🌈 Prism RGB (K668WBO-RGB)
 
-Prism RGB controls the wired Redragon Trundle K668WBO-RGB on Windows. Solid red, green and blue have been verified on the physical keyboard with the official software closed. The app includes a local preview, brightness and lighting controls, JSON presets, and connection diagnostics.
+My first experiment with AI-assisted reverse engineering.
 
-## Use Prism RGB
+**Codex + REA + Ghidra**
 
-From the project directory, launch the app with `.\.venv\Scripts\python.exe -m prism_rgb`. Connect the keyboard by USB and exit the official Redragon app. The device status updates automatically, and **Refresh** rescans on demand. The illustration uses a generic layout.
+Prism RGB is a native Windows desktop application built with Python and PySide6, developed entirely through prompting Codex. Using REA for runtime instrumentation and Ghidra for static binary analysis, Codex reverse-engineered the Redragon Trundle K668WBO-RGB's proprietary USB HID lighting protocol and built a standalone RGB controller around it.
 
-Enter a six-digit RGB color or click the color swatch, then click **Apply to keyboard**. Choose **Static color**, **Breathing**, **Rainbow cycling**, **Rainbow wave**, or **Color pulse**. Brightness and animation speed update while live control is active.
+![Prism RGB](assets/images/screenshot.png)
 
-Click a key on the K668 layout to select it. Ctrl-click to select several keys, then use **Set key color**. **Reset selected** restores their base effect. Save and load presets to reuse key colors and effect settings.
+## Demonstration
 
-Live control resumes after a USB reconnect. **Release keyboard** stops the stream and cancels automatic resumption, including while unplugged. The last lighting settings are stored locally and restored when the app opens. Click **Apply to keyboard** to start a new session. **Diagnostics** shows detection and lighting events.
+Real-time hardware RGB control with the official Redragon software completely closed.
 
-## Build from source
+![Keyboard RGB Demo](assets/images/keys.gif)
 
-Use 64-bit Python 3.11 on x64 Windows. From the project directory in PowerShell:
+## Features
+
+- Real-time RGB color and brightness control
+- Custom lighting presets
+- Automatic device detection and diagnostics
+- Direct USB HID communication
+- No proprietary software required
+
+## Reverse Engineering
+
+This project was an experiment in AI-assisted reverse engineering using:
+
+- **Codex** — protocol implementation and application development.
+- **REA** — runtime analysis and instrumentation.
+- **Ghidra** — static binary analysis.
+
+The proprietary lighting protocol was successfully reverse-engineered and verified on physical hardware.
+
+See [PROTOCOL.md](PROTOCOL.md) for technical details.
+
+## Running from Source
+
+Requires Windows and Python 3.11.
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -B -m prism_rgb
-.\build.ps1 -SmokeTest
+.\.venv\Scripts\python.exe -m prism_rgb
 ```
 
-The build script runs unit tests, produces the one-file executable at `dist\Prism RGB.exe`, and prints its SHA-256. With `-SmokeTest`, it launches the packaged executable and waits for a JSON result from the live Windows detection and Qt rendering path. The two direct dependencies are version-pinned in `requirements.txt`.
-
-The device identification and preset tests can run without Qt:
+## Build
 
 ```powershell
-python -B -m unittest discover -s tests -v
+powershell -ExecutionPolicy Bypass -File build.ps1
 ```
 
-See [PROTOCOL.md](PROTOCOL.md) for the evidence ledger and [PROGRESS.md](PROGRESS.md) for hardware and packaging verification status.
+The standalone executable is generated at `dist/Prism RGB.exe`.
+
+---
+
+An independent experimental project. Not affiliated with Redragon or BY Tech.
