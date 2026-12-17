@@ -15,6 +15,7 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Unit tests failed.' }
 
     $buildArgs = @('--noconfirm', '--clean', '--windowed', '--onefile',
+        '--icon', '.\assets\images\icon.ico',
         '--paths', $project, '--name', 'Prism RGB', '.\prism_rgb\__main__.py')
     & $python -B -m PyInstaller @buildArgs
     if ($LASTEXITCODE -ne 0) { throw 'PyInstaller failed.' }
