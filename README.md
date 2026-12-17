@@ -1,9 +1,10 @@
-# 🌈 Prism RGB
+# 🌈 Prism RGB (K668WBO-RGB)
 
-My first reverse engineering project using
-### Codex + REA + GhidraCodex + REA + Ghidra**.
+My first experiment with AI-assisted reverse engineering.
 
-Prism RGB is an independent RGB control application for the Redragon Trundle K668WBO-RGB keyboard. The project explores reverse engineering a proprietary USB HID protocol and implementing a functional alternative to the manufacturer's software.
+**Codex + REA + Ghidra**
+
+Prism RGB is a native Windows desktop application built with Python and PySide6, developed entirely through prompting Codex. Using REA for runtime instrumentation and Ghidra for static binary analysis, Codex reverse-engineered the Redragon Trundle K668WBO-RGB's proprietary USB HID lighting protocol and built a standalone RGB controller around it.
 
 ![Prism RGB](assets/images/screenshot.png)
 
