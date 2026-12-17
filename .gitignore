@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Development environments
+.idea/
+.vscode/
+
+# Reverse engineering
+.tools/
+vendor/
+captures/
+Redragon K668WBO-RGB/
+ghidra*/
+
+# Local configuration
+.env
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
